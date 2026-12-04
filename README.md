@@ -1,3 +1,4 @@
+
 # Java-Password-checker
 
 # Overview
@@ -16,7 +17,7 @@ Java application that evaluates password strength based on length, uppercase let
 - Outputs a strength rating (Weak, Strong, Very strong) and a visual checklist of met criteria.
 
 # Output
-<img width="703" height="247" alt="Java password checker output" src="https://github.com/user-attachments/assets/0bb1d6e8-abda-4c26-86b8-d03061bba2aa" />
+<img width="666" height="257" alt="Screenshot 2026-12-04 114752" src="https://github.com/user-attachments/assets/9ef99a9c-ef43-4028-8ffc-a3b4c5e955ae" />
 
 # Objective
 The goal of this project is to practice fundamental Java programming concepts—such as loops, conditional statements, methods, and arrays—while building a practical rule-based validation utility.
